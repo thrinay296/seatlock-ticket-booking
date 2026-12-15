@@ -38,3 +38,9 @@ Preliminary attempts excluded from the table included a looping plan stopped man
 ## Reproduce
 
 Use only an isolated local demo database. Start the JAR on 127.0.0.1 with PORT=18322, SERVER_ADDRESS=127.0.0.1, DEMO=true and WRITE_LIMIT=10000. Set PGPORT, PGDATABASE, PGUSER, PGPASSWORD for the same local cluster and JMETER_HOME for JMeter 5.6.3. Put java and psql on PATH. Set LOCAL_BENCHMARK=yes and run `python load/run.py` from the repository root. Set RAMP=15 and run `python load/run.py 500 1000` for the paced profile. The harness creates persistent test fixtures and reports rows to stdout. Start with a fresh directory for JTL files if reusing show IDs. Never use these settings on public hosting.
+
+## Hosted verification
+
+[GitHub Actions](https://github.com/thrinay296/seatlock-ticket-booking/actions/runs/49582221931) passed on merged commit e9db182, including PostgreSQL Testcontainers and the Docker build. Render reported Spring startup in 124.7 seconds and both migrations succeeded on Neon PostgreSQL 17. Initial readiness attempts timed out during startup. Once live, readiness and liveness returned UP. Swagger UI and the OpenAPI JSON returned HTTP 200.
+
+On 15 December 2026 Chrome displayed the public schedule and selected A01 and A02 for ₹600. The HTTPS API returned 30 shows, accepted registration and login, denied customer access to admin resources with 403, reserved one seat, simulated timeout then success, replayed the same confirmation without a second booking, and showed a cancelled booking and available seat after refund simulation. No public load tests were run.
