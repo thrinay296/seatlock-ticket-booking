@@ -1,0 +1,39 @@
+*{box-sizing:border-box}
+:root{font:16px/1.55 system-ui,sans-serif;color:#172c2c;background:#faf9f4;--green:#005e50;--line:#d7dbd3}
+body{margin:0}nav,main,footer{width:min(1120px,92%);margin:auto}
+header,footer{border-bottom:1px solid var(--line)}nav,.row,#links,.bar{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+nav,.bar{justify-content:space-between}nav{padding:18px 0}
+button,input,select,textarea{font:inherit;border-radius:8px;padding:11px 16px;max-width:100%}
+button{border:0;background:var(--green);color:white;font-weight:650;cursor:pointer}
+button:hover{filter:brightness(1.17)}button:disabled{opacity:.5;cursor:default}
+.brand,.plain{background:none;color:inherit;padding:6px 0}.brand{font-size:24px;letter-spacing:-1px;display:flex;align-items:center;gap:10px}
+.brand i{width:30px;height:23px;background:var(--green);transform:rotate(-13deg);border-radius:4px;display:block}
+.brand i:after{content:'';display:block;height:100%;border-right:2px dashed white;width:62%}
+main{padding:48px 0 70px;min-height:78vh}footer{border-top:1px solid var(--line);padding:24px 0;color:#536564;font-size:14px}
+h1,h2,h3,p{margin:0 0 14px}h1{font:normal clamp(38px,6vw,68px)/1.08 Georgia,serif;letter-spacing:-2px}h2{font:normal 32px Georgia,serif}h3{font-size:21px}
+small,.eyebrow{color:var(--green);font-size:12px;font-weight:750;letter-spacing:1.7px;text-transform:uppercase}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(290px,100%),1fr));gap:26px;margin:28px 0}
+article{min-width:0;overflow-wrap:anywhere}article p,.muted{color:#556562}
+.poster{position:relative;isolation:isolate;overflow:hidden;aspect-ratio:1.12;border-radius:14px;background:#153b40;margin-bottom:20px;color:#fff0cd}
+.poster b{position:absolute;bottom:8%;left:7%;width:86%;font:italic clamp(33px,4vw,58px)/.97 Georgia;letter-spacing:-2px;text-shadow:0 2px 12px #0005}
+.poster:before,.poster:after{content:'';position:absolute;z-index:-1}
+.p1{background:linear-gradient(#ed7652,#f5be7a 60%,#19555a 60%)}
+.p1:before{background:#ffe9ac;width:44%;aspect-ratio:1;border-radius:50%;top:10%;left:14%}
+.p1:after{background:#10383e;inset:0;clip-path:polygon(0 81%,60% 57%,63% 24%,61% 24%,67% 17%,73% 24%,71% 24%,75% 53%,100% 45%,100% 100%,0 100%)}
+.p2{background:#18215d}.p2:before{inset:-35% -35% 14% 6%;border-radius:50%;background:repeating-radial-gradient(circle,#638cfa 0 3px,transparent 4px 13px)}
+.p2:after{background:#f8b99a;width:23%;aspect-ratio:1;top:22%;left:40%;border-radius:50%}
+.p0{background:#f2d48a}.p0:before{inset:0;background:#548774;clip-path:polygon(0 35%,24% 10%,61% 53%,100% 18%,100% 100%,0 100%)}
+.p0:after{inset:0;background:#173e34;clip-path:polygon(0 67%,48% 38%,100% 69%,100% 100%,0 100%)}
+.outline,.pill{background:transparent;color:var(--green);border:1px solid #9daea7}.pill{border-radius:40px;padding:8px 18px}
+.active,.selected{background:var(--green)!important;color:white!important}
+.panel,form{background:white;border:1px solid var(--line);border-radius:14px;padding:24px;margin:18px 0}
+form{display:grid;gap:14px;max-width:500px}input,select,textarea{width:100%;border:1px solid #a7b5ae;background:white;color:inherit}
+label{display:block;font-size:14px;font-weight:600}label>*{margin-top:5px}
+.split{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(260px,1fr);gap:32px}
+.map{overflow:auto;padding:14px 0}.seats{display:flex;gap:5px;width:max-content;margin:5px auto}
+.seats button{padding:0;font-size:11px;width:36px;height:32px;border-radius:8px 8px 3px 3px;background:#e1f2e8;color:#135b47;border:1px solid #99beac}
+.seats button:disabled{background:#dededb;color:#646866;border-color:transparent}
+.screen{border-top:4px solid #86a29b;border-radius:50%;text-align:center;margin:24px auto;width:80%;padding-top:10px}
+#notice:not(:empty){position:fixed;bottom:18px;left:50%;transform:translateX(-50%);padding:15px 22px;background:#192e30;color:white;border-radius:10px;width:max-content;max-width:94vw}
+hr{border:0;border-top:1px solid var(--line);margin:20px 0}.entry{padding:12px 0;border-bottom:1px solid var(--line)}
+@media(max-width:750px){.split{grid-template-columns:1fr;gap:4px}main{padding-top:26px}nav,#links,.row{gap:8px}button{font-size:14px;padding:10px}.panel{padding:14px}.seats{gap:3px}.seats button{width:23px;height:27px;font-size:9px}.grid{grid-template-columns:1fr}}
