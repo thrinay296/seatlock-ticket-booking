@@ -21,6 +21,8 @@ For a native build, install Java 21 and Maven, export the same settings plus DB_
 
 11 local tests passed. Ten requests across two application processes produced one winner. JMeter found one winner in every reported single-seat run. Connection failures affected larger bursts. See the [test report](docs/TEST_REPORT.md) before interpreting throughput.
 
-Live demo pending verification. Rectangular layouts, a 30-day starter schedule, simulated payments, per-instance throttling and recent history limited to 200 entries. AI-assisted implementation and documentation.
+[Live demo](https://seatlock-ticket-booking.onrender.com) · [Swagger](https://seatlock-ticket-booking.onrender.com/swagger-ui/index.html) · [Readiness](https://seatlock-ticket-booking.onrender.com/actuator/health/readiness) · [Verified CI](https://github.com/thrinay296/seatlock-ticket-booking/actions/runs/49582221931)
+
+The free service sleeps when idle. Allow a few minutes for startup. Rectangular layouts, a 30-day starter schedule, simulated payments, per-instance throttling and recent history limited to 200 entries. AI-assisted implementation and documentation.
 
 [Architecture](docs/ARCHITECTURE.md) · [Database](docs/DATABASE.md) · [Concurrency](docs/CONCURRENCY.md) · [Booking flow](docs/BOOKING_FLOW.md) · [API](docs/API_REFERENCE.md) · [Security](docs/SECURITY.md) · [Deployment](docs/DEPLOYMENT.md) · [Decisions](docs/DESIGN_DECISIONS.md)

@@ -1,6 +1,6 @@
 # Deployment checklist
 
-Local verification and cloud verification are separate. No public URL is asserted here.
+[SeatLock on Render](https://seatlock-ticket-booking.onrender.com) was verified on 15 December 2026 using Render Free and Neon Free in Ohio. The service used the public Git repository form, Docker and main. For direct TLS the JDBC URL included sslmode=verify-full&sslfactory=org.postgresql.ssl.DefaultJavaSSLFactory. The pool was limited to four connections. Check the deployed commit after changes as public Git URLs may need manual deployment. The Blueprint below is an alternative for a new deployment.
 
 1. Run mvn verify with Java 21 and Docker for PostgreSQL Testcontainers. The Actions job also builds the image. The Dockerfile skips tests during packaging because the test stage needs Docker.
 2. Provision a free Neon project with PostgreSQL 17. Use the direct database endpoint and a dedicated role that owns the application schema. Set DB_URL to jdbc:postgresql://HOST/DB?sslmode=verify-full and provide DB_USER and DB_PASSWORD separately. Use a trusted CA bundle if required. Keep credentials out of the URL.
