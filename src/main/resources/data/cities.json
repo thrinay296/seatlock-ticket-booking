@@ -1,0 +1,1677 @@
+[
+ {
+  "name": "Vijayawada",
+  "region": "Andhra Pradesh",
+  "territory": false,
+  "preferred": [
+   "te"
+  ],
+  "lat": 16.50745,
+  "lon": 80.6466
+ },
+ {
+  "name": "Visakhapatnam",
+  "region": "Andhra Pradesh",
+  "territory": false,
+  "preferred": [
+   "te"
+  ],
+  "lat": 17.68009,
+  "lon": 83.20161
+ },
+ {
+  "name": "Tirupati",
+  "region": "Andhra Pradesh",
+  "territory": false,
+  "preferred": [
+   "te"
+  ],
+  "lat": 13.63551,
+  "lon": 79.41989
+ },
+ {
+  "name": "Guntur",
+  "region": "Andhra Pradesh",
+  "territory": false,
+  "preferred": [
+   "te"
+  ],
+  "lat": 16.29974,
+  "lon": 80.45729
+ },
+ {
+  "name": "Nellore",
+  "region": "Andhra Pradesh",
+  "territory": false,
+  "preferred": [
+   "te"
+  ],
+  "lat": 14.44992,
+  "lon": 79.98697
+ },
+ {
+  "name": "Kakinada",
+  "region": "Andhra Pradesh",
+  "territory": false,
+  "preferred": [
+   "te"
+  ],
+  "lat": 16.96036,
+  "lon": 82.23809
+ },
+ {
+  "name": "Rajahmundry",
+  "region": "Andhra Pradesh",
+  "territory": false,
+  "preferred": [
+   "te"
+  ],
+  "lat": 17.00517,
+  "lon": 81.77784
+ },
+ {
+  "name": "Kurnool",
+  "region": "Andhra Pradesh",
+  "territory": false,
+  "preferred": [
+   "te"
+  ],
+  "lat": 15.82887,
+  "lon": 78.03602
+ },
+ {
+  "name": "Anantapur",
+  "region": "Andhra Pradesh",
+  "territory": false,
+  "preferred": [
+   "te"
+  ],
+  "lat": 14.67784,
+  "lon": 77.60813
+ },
+ {
+  "name": "Kadapa",
+  "region": "Andhra Pradesh",
+  "territory": false,
+  "preferred": [
+   "te"
+  ],
+  "lat": 14.47995,
+  "lon": 78.82346
+ },
+ {
+  "name": "Eluru",
+  "region": "Andhra Pradesh",
+  "territory": false,
+  "preferred": [
+   "te"
+  ],
+  "lat": 16.71311,
+  "lon": 81.10437
+ },
+ {
+  "name": "Ongole",
+  "region": "Andhra Pradesh",
+  "territory": false,
+  "preferred": [
+   "te"
+  ],
+  "lat": 15.50357,
+  "lon": 80.04454
+ },
+ {
+  "name": "Tenali",
+  "region": "Andhra Pradesh",
+  "territory": false,
+  "preferred": [
+   "te"
+  ],
+  "lat": null,
+  "lon": null
+ },
+ {
+  "name": "Srikakulam",
+  "region": "Andhra Pradesh",
+  "territory": false,
+  "preferred": [
+   "te"
+  ],
+  "lat": 18.2989,
+  "lon": 83.89751
+ },
+ {
+  "name": "Vizianagaram",
+  "region": "Andhra Pradesh",
+  "territory": false,
+  "preferred": [
+   "te"
+  ],
+  "lat": 18.11692,
+  "lon": 83.41148
+ },
+ {
+  "name": "Hyderabad",
+  "region": "Telangana",
+  "territory": false,
+  "preferred": [
+   "te"
+  ],
+  "lat": 17.38405,
+  "lon": 78.45636
+ },
+ {
+  "name": "Secunderabad",
+  "region": "Telangana",
+  "territory": false,
+  "preferred": [
+   "te"
+  ],
+  "lat": 17.50427,
+  "lon": 78.54263
+ },
+ {
+  "name": "Warangal",
+  "region": "Telangana",
+  "territory": false,
+  "preferred": [
+   "te"
+  ],
+  "lat": 18.0,
+  "lon": 79.58333
+ },
+ {
+  "name": "Karimnagar",
+  "region": "Telangana",
+  "territory": false,
+  "preferred": [
+   "te"
+  ],
+  "lat": 18.43915,
+  "lon": 79.12856
+ },
+ {
+  "name": "Nizamabad",
+  "region": "Telangana",
+  "territory": false,
+  "preferred": [
+   "te"
+  ],
+  "lat": 18.67154,
+  "lon": 78.0988
+ },
+ {
+  "name": "Khammam",
+  "region": "Telangana",
+  "territory": false,
+  "preferred": [
+   "te"
+  ],
+  "lat": 17.24767,
+  "lon": 80.14368
+ },
+ {
+  "name": "Mahbubnagar",
+  "region": "Telangana",
+  "territory": false,
+  "preferred": [
+   "te"
+  ],
+  "lat": 16.74385,
+  "lon": 77.98597
+ },
+ {
+  "name": "Chennai",
+  "region": "Tamil Nadu",
+  "territory": false,
+  "preferred": [
+   "ta"
+  ],
+  "lat": 13.08784,
+  "lon": 80.27847
+ },
+ {
+  "name": "Coimbatore",
+  "region": "Tamil Nadu",
+  "territory": false,
+  "preferred": [
+   "ta"
+  ],
+  "lat": 11.00555,
+  "lon": 76.96612
+ },
+ {
+  "name": "Madurai",
+  "region": "Tamil Nadu",
+  "territory": false,
+  "preferred": [
+   "ta"
+  ],
+  "lat": 9.919,
+  "lon": 78.11953
+ },
+ {
+  "name": "Salem",
+  "region": "Tamil Nadu",
+  "territory": false,
+  "preferred": [
+   "ta"
+  ],
+  "lat": 11.65376,
+  "lon": 78.15538
+ },
+ {
+  "name": "Tiruchirappalli",
+  "region": "Tamil Nadu",
+  "territory": false,
+  "preferred": [
+   "ta"
+  ],
+  "lat": 10.8155,
+  "lon": 78.69651
+ },
+ {
+  "name": "Tirunelveli",
+  "region": "Tamil Nadu",
+  "territory": false,
+  "preferred": [
+   "ta"
+  ],
+  "lat": 8.72742,
+  "lon": 77.6838
+ },
+ {
+  "name": "Erode",
+  "region": "Tamil Nadu",
+  "territory": false,
+  "preferred": [
+   "ta"
+  ],
+  "lat": 11.3428,
+  "lon": 77.72741
+ },
+ {
+  "name": "Vellore",
+  "region": "Tamil Nadu",
+  "territory": false,
+  "preferred": [
+   "ta"
+  ],
+  "lat": 12.9184,
+  "lon": 79.13255
+ },
+ {
+  "name": "Thanjavur",
+  "region": "Tamil Nadu",
+  "territory": false,
+  "preferred": [
+   "ta"
+  ],
+  "lat": 10.78523,
+  "lon": 79.13909
+ },
+ {
+  "name": "Bengaluru",
+  "region": "Karnataka",
+  "territory": false,
+  "preferred": [
+   "kn"
+  ],
+  "lat": 12.97194,
+  "lon": 77.59369
+ },
+ {
+  "name": "Mysuru",
+  "region": "Karnataka",
+  "territory": false,
+  "preferred": [
+   "kn"
+  ],
+  "lat": 12.29791,
+  "lon": 76.63925
+ },
+ {
+  "name": "Mangaluru",
+  "region": "Karnataka",
+  "territory": false,
+  "preferred": [
+   "kn"
+  ],
+  "lat": 12.91723,
+  "lon": 74.85603
+ },
+ {
+  "name": "Hubballi",
+  "region": "Karnataka",
+  "territory": false,
+  "preferred": [
+   "kn"
+  ],
+  "lat": 15.34776,
+  "lon": 75.13378
+ },
+ {
+  "name": "Dharwad",
+  "region": "Karnataka",
+  "territory": false,
+  "preferred": [
+   "kn"
+  ],
+  "lat": 15.46005,
+  "lon": 75.00778
+ },
+ {
+  "name": "Belagavi",
+  "region": "Karnataka",
+  "territory": false,
+  "preferred": [
+   "kn"
+  ],
+  "lat": 15.85212,
+  "lon": 74.50447
+ },
+ {
+  "name": "Shivamogga",
+  "region": "Karnataka",
+  "territory": false,
+  "preferred": [
+   "kn"
+  ],
+  "lat": 13.93157,
+  "lon": 75.56791
+ },
+ {
+  "name": "Kochi",
+  "region": "Kerala",
+  "territory": false,
+  "preferred": [
+   "ml"
+  ],
+  "lat": 9.93988,
+  "lon": 76.26022
+ },
+ {
+  "name": "Thiruvananthapuram",
+  "region": "Kerala",
+  "territory": false,
+  "preferred": [
+   "ml"
+  ],
+  "lat": 8.4855,
+  "lon": 76.94924
+ },
+ {
+  "name": "Kozhikode",
+  "region": "Kerala",
+  "territory": false,
+  "preferred": [
+   "ml"
+  ],
+  "lat": 11.24802,
+  "lon": 75.7804
+ },
+ {
+  "name": "Thrissur",
+  "region": "Kerala",
+  "territory": false,
+  "preferred": [
+   "ml"
+  ],
+  "lat": 10.51667,
+  "lon": 76.21667
+ },
+ {
+  "name": "Kollam",
+  "region": "Kerala",
+  "territory": false,
+  "preferred": [
+   "ml"
+  ],
+  "lat": 8.88113,
+  "lon": 76.58469
+ },
+ {
+  "name": "Kannur",
+  "region": "Kerala",
+  "territory": false,
+  "preferred": [
+   "ml"
+  ],
+  "lat": 11.86752,
+  "lon": 75.35763
+ },
+ {
+  "name": "Palakkad",
+  "region": "Kerala",
+  "territory": false,
+  "preferred": [
+   "ml"
+  ],
+  "lat": 10.77319,
+  "lon": 76.65366
+ },
+ {
+  "name": "Mumbai",
+  "region": "Maharashtra",
+  "territory": false,
+  "preferred": [
+   "mr",
+   "hi"
+  ],
+  "lat": 19.07283,
+  "lon": 72.88261
+ },
+ {
+  "name": "Navi Mumbai",
+  "region": "Maharashtra",
+  "territory": false,
+  "preferred": [
+   "mr",
+   "hi"
+  ],
+  "lat": 19.03681,
+  "lon": 73.01582
+ },
+ {
+  "name": "Pune",
+  "region": "Maharashtra",
+  "territory": false,
+  "preferred": [
+   "mr",
+   "hi"
+  ],
+  "lat": 18.51957,
+  "lon": 73.85535
+ },
+ {
+  "name": "Nagpur",
+  "region": "Maharashtra",
+  "territory": false,
+  "preferred": [
+   "mr",
+   "hi"
+  ],
+  "lat": 21.14631,
+  "lon": 79.08491
+ },
+ {
+  "name": "Nashik",
+  "region": "Maharashtra",
+  "territory": false,
+  "preferred": [
+   "mr",
+   "hi"
+  ],
+  "lat": 19.99727,
+  "lon": 73.79096
+ },
+ {
+  "name": "Thane",
+  "region": "Maharashtra",
+  "territory": false,
+  "preferred": [
+   "mr",
+   "hi"
+  ],
+  "lat": 19.19704,
+  "lon": 72.96355
+ },
+ {
+  "name": "Chhatrapati Sambhajinagar",
+  "region": "Maharashtra",
+  "territory": false,
+  "preferred": [
+   "mr",
+   "hi"
+  ],
+  "lat": 19.87757,
+  "lon": 75.34226
+ },
+ {
+  "name": "Kolhapur",
+  "region": "Maharashtra",
+  "territory": false,
+  "preferred": [
+   "mr",
+   "hi"
+  ],
+  "lat": 16.69563,
+  "lon": 74.23167
+ },
+ {
+  "name": "Solapur",
+  "region": "Maharashtra",
+  "territory": false,
+  "preferred": [
+   "mr",
+   "hi"
+  ],
+  "lat": 17.67152,
+  "lon": 75.91044
+ },
+ {
+  "name": "Ahmedabad",
+  "region": "Gujarat",
+  "territory": false,
+  "preferred": [
+   "gu",
+   "hi"
+  ],
+  "lat": 23.02579,
+  "lon": 72.58727
+ },
+ {
+  "name": "Surat",
+  "region": "Gujarat",
+  "territory": false,
+  "preferred": [
+   "gu",
+   "hi"
+  ],
+  "lat": 21.19594,
+  "lon": 72.83023
+ },
+ {
+  "name": "Vadodara",
+  "region": "Gujarat",
+  "territory": false,
+  "preferred": [
+   "gu",
+   "hi"
+  ],
+  "lat": 22.29941,
+  "lon": 73.20812
+ },
+ {
+  "name": "Rajkot",
+  "region": "Gujarat",
+  "territory": false,
+  "preferred": [
+   "gu",
+   "hi"
+  ],
+  "lat": 22.29161,
+  "lon": 70.79322
+ },
+ {
+  "name": "Gandhinagar",
+  "region": "Gujarat",
+  "territory": false,
+  "preferred": [
+   "gu",
+   "hi"
+  ],
+  "lat": 23.21667,
+  "lon": 72.68333
+ },
+ {
+  "name": "Bhavnagar",
+  "region": "Gujarat",
+  "territory": false,
+  "preferred": [
+   "gu",
+   "hi"
+  ],
+  "lat": 21.76287,
+  "lon": 72.15331
+ },
+ {
+  "name": "Kolkata",
+  "region": "West Bengal",
+  "territory": false,
+  "preferred": [
+   "bn"
+  ],
+  "lat": 22.56263,
+  "lon": 88.36304
+ },
+ {
+  "name": "Howrah",
+  "region": "West Bengal",
+  "territory": false,
+  "preferred": [
+   "bn"
+  ],
+  "lat": 22.57688,
+  "lon": 88.31857
+ },
+ {
+  "name": "Durgapur",
+  "region": "West Bengal",
+  "territory": false,
+  "preferred": [
+   "bn"
+  ],
+  "lat": 23.51583,
+  "lon": 87.30801
+ },
+ {
+  "name": "Asansol",
+  "region": "West Bengal",
+  "territory": false,
+  "preferred": [
+   "bn"
+  ],
+  "lat": 23.68333,
+  "lon": 86.98333
+ },
+ {
+  "name": "Siliguri",
+  "region": "West Bengal",
+  "territory": false,
+  "preferred": [
+   "bn"
+  ],
+  "lat": 26.71004,
+  "lon": 88.42851
+ },
+ {
+  "name": "Lucknow",
+  "region": "Uttar Pradesh",
+  "territory": false,
+  "preferred": [
+   "hi"
+  ],
+  "lat": 26.83928,
+  "lon": 80.92313
+ },
+ {
+  "name": "Kanpur",
+  "region": "Uttar Pradesh",
+  "territory": false,
+  "preferred": [
+   "hi"
+  ],
+  "lat": 26.46523,
+  "lon": 80.34975
+ },
+ {
+  "name": "Agra",
+  "region": "Uttar Pradesh",
+  "territory": false,
+  "preferred": [
+   "hi"
+  ],
+  "lat": 27.18333,
+  "lon": 78.01667
+ },
+ {
+  "name": "Varanasi",
+  "region": "Uttar Pradesh",
+  "territory": false,
+  "preferred": [
+   "hi"
+  ],
+  "lat": 25.31668,
+  "lon": 83.01041
+ },
+ {
+  "name": "Prayagraj",
+  "region": "Uttar Pradesh",
+  "territory": false,
+  "preferred": [
+   "hi"
+  ],
+  "lat": 25.44478,
+  "lon": 81.84322
+ },
+ {
+  "name": "Meerut",
+  "region": "Uttar Pradesh",
+  "territory": false,
+  "preferred": [
+   "hi"
+  ],
+  "lat": 28.98002,
+  "lon": 77.70636
+ },
+ {
+  "name": "Bareilly",
+  "region": "Uttar Pradesh",
+  "territory": false,
+  "preferred": [
+   "hi"
+  ],
+  "lat": 28.36678,
+  "lon": 79.43167
+ },
+ {
+  "name": "Gorakhpur",
+  "region": "Uttar Pradesh",
+  "territory": false,
+  "preferred": [
+   "hi"
+  ],
+  "lat": 26.76628,
+  "lon": 83.36889
+ },
+ {
+  "name": "Noida",
+  "region": "Uttar Pradesh",
+  "territory": false,
+  "preferred": [
+   "hi"
+  ],
+  "lat": 28.58,
+  "lon": 77.33
+ },
+ {
+  "name": "Greater Noida",
+  "region": "Uttar Pradesh",
+  "territory": false,
+  "preferred": [
+   "hi"
+  ],
+  "lat": 28.49615,
+  "lon": 77.53601
+ },
+ {
+  "name": "Ghaziabad",
+  "region": "Uttar Pradesh",
+  "territory": false,
+  "preferred": [
+   "hi"
+  ],
+  "lat": 28.66535,
+  "lon": 77.43915
+ },
+ {
+  "name": "Jaipur",
+  "region": "Rajasthan",
+  "territory": false,
+  "preferred": [
+   "hi"
+  ],
+  "lat": 26.91962,
+  "lon": 75.78781
+ },
+ {
+  "name": "Jodhpur",
+  "region": "Rajasthan",
+  "territory": false,
+  "preferred": [
+   "hi"
+  ],
+  "lat": 26.26841,
+  "lon": 73.00594
+ },
+ {
+  "name": "Udaipur",
+  "region": "Rajasthan",
+  "territory": false,
+  "preferred": [
+   "hi"
+  ],
+  "lat": 24.58584,
+  "lon": 73.71346
+ },
+ {
+  "name": "Kota",
+  "region": "Rajasthan",
+  "territory": false,
+  "preferred": [
+   "hi"
+  ],
+  "lat": 25.18254,
+  "lon": 75.83907
+ },
+ {
+  "name": "Ajmer",
+  "region": "Rajasthan",
+  "territory": false,
+  "preferred": [
+   "hi"
+  ],
+  "lat": 26.4521,
+  "lon": 74.63867
+ },
+ {
+  "name": "Bikaner",
+  "region": "Rajasthan",
+  "territory": false,
+  "preferred": [
+   "hi"
+  ],
+  "lat": 28.01762,
+  "lon": 73.31495
+ },
+ {
+  "name": "Indore",
+  "region": "Madhya Pradesh",
+  "territory": false,
+  "preferred": [
+   "hi"
+  ],
+  "lat": 22.71792,
+  "lon": 75.8333
+ },
+ {
+  "name": "Bhopal",
+  "region": "Madhya Pradesh",
+  "territory": false,
+  "preferred": [
+   "hi"
+  ],
+  "lat": 23.25469,
+  "lon": 77.40289
+ },
+ {
+  "name": "Jabalpur",
+  "region": "Madhya Pradesh",
+  "territory": false,
+  "preferred": [
+   "hi"
+  ],
+  "lat": 23.16697,
+  "lon": 79.95006
+ },
+ {
+  "name": "Gwalior",
+  "region": "Madhya Pradesh",
+  "territory": false,
+  "preferred": [
+   "hi"
+  ],
+  "lat": 26.22983,
+  "lon": 78.17337
+ },
+ {
+  "name": "Ujjain",
+  "region": "Madhya Pradesh",
+  "territory": false,
+  "preferred": [
+   "hi"
+  ],
+  "lat": 23.18239,
+  "lon": 75.77643
+ },
+ {
+  "name": "Ludhiana",
+  "region": "Punjab",
+  "territory": false,
+  "preferred": [
+   "pa",
+   "hi"
+  ],
+  "lat": 30.91204,
+  "lon": 75.85379
+ },
+ {
+  "name": "Amritsar",
+  "region": "Punjab",
+  "territory": false,
+  "preferred": [
+   "pa",
+   "hi"
+  ],
+  "lat": 31.62234,
+  "lon": 74.87534
+ },
+ {
+  "name": "Jalandhar",
+  "region": "Punjab",
+  "territory": false,
+  "preferred": [
+   "pa",
+   "hi"
+  ],
+  "lat": 31.32556,
+  "lon": 75.57917
+ },
+ {
+  "name": "Patiala",
+  "region": "Punjab",
+  "territory": false,
+  "preferred": [
+   "pa",
+   "hi"
+  ],
+  "lat": 30.33625,
+  "lon": 76.3922
+ },
+ {
+  "name": "Bathinda",
+  "region": "Punjab",
+  "territory": false,
+  "preferred": [
+   "pa",
+   "hi"
+  ],
+  "lat": 30.20747,
+  "lon": 74.93893
+ },
+ {
+  "name": "Panipat",
+  "region": "Haryana",
+  "territory": false,
+  "preferred": [
+   "hi"
+  ],
+  "lat": 29.38747,
+  "lon": 76.96825
+ },
+ {
+  "name": "Karnal",
+  "region": "Haryana",
+  "territory": false,
+  "preferred": [
+   "hi"
+  ],
+  "lat": 29.69197,
+  "lon": 76.98448
+ },
+ {
+  "name": "Ambala",
+  "region": "Haryana",
+  "territory": false,
+  "preferred": [
+   "hi"
+  ],
+  "lat": 30.36099,
+  "lon": 76.79782
+ },
+ {
+  "name": "Hisar",
+  "region": "Haryana",
+  "territory": false,
+  "preferred": [
+   "hi"
+  ],
+  "lat": 29.15394,
+  "lon": 75.72294
+ },
+ {
+  "name": "Rohtak",
+  "region": "Haryana",
+  "territory": false,
+  "preferred": [
+   "hi"
+  ],
+  "lat": 28.89447,
+  "lon": 76.58917
+ },
+ {
+  "name": "Gurugram",
+  "region": "Haryana",
+  "territory": false,
+  "preferred": [
+   "hi"
+  ],
+  "lat": 28.4601,
+  "lon": 77.02635
+ },
+ {
+  "name": "Faridabad",
+  "region": "Haryana",
+  "territory": false,
+  "preferred": [
+   "hi"
+  ],
+  "lat": 28.41124,
+  "lon": 77.31316
+ },
+ {
+  "name": "Bhubaneswar",
+  "region": "Odisha",
+  "territory": false,
+  "preferred": [
+   "or"
+  ],
+  "lat": 20.27241,
+  "lon": 85.83385
+ },
+ {
+  "name": "Cuttack",
+  "region": "Odisha",
+  "territory": false,
+  "preferred": [
+   "or"
+  ],
+  "lat": 20.46497,
+  "lon": 85.87927
+ },
+ {
+  "name": "Rourkela",
+  "region": "Odisha",
+  "territory": false,
+  "preferred": [
+   "or"
+  ],
+  "lat": 22.22496,
+  "lon": 84.86414
+ },
+ {
+  "name": "Sambalpur",
+  "region": "Odisha",
+  "territory": false,
+  "preferred": [
+   "or"
+  ],
+  "lat": 21.46527,
+  "lon": 83.97573
+ },
+ {
+  "name": "Berhampur",
+  "region": "Odisha",
+  "territory": false,
+  "preferred": [
+   "or"
+  ],
+  "lat": 19.31151,
+  "lon": 84.7929
+ },
+ {
+  "name": "Patna",
+  "region": "Bihar",
+  "territory": false,
+  "preferred": [
+   "hi",
+   "bho"
+  ],
+  "lat": 25.59408,
+  "lon": 85.13563
+ },
+ {
+  "name": "Gaya",
+  "region": "Bihar",
+  "territory": false,
+  "preferred": [
+   "hi",
+   "bho"
+  ],
+  "lat": 24.79686,
+  "lon": 85.00385
+ },
+ {
+  "name": "Muzaffarpur",
+  "region": "Bihar",
+  "territory": false,
+  "preferred": [
+   "hi",
+   "bho"
+  ],
+  "lat": 26.12259,
+  "lon": 85.39055
+ },
+ {
+  "name": "Bhagalpur",
+  "region": "Bihar",
+  "territory": false,
+  "preferred": [
+   "hi",
+   "bho"
+  ],
+  "lat": 25.24446,
+  "lon": 86.97183
+ },
+ {
+  "name": "Darbhanga",
+  "region": "Bihar",
+  "territory": false,
+  "preferred": [
+   "hi",
+   "bho"
+  ],
+  "lat": 26.15216,
+  "lon": 85.89707
+ },
+ {
+  "name": "Ranchi",
+  "region": "Jharkhand",
+  "territory": false,
+  "preferred": [
+   "hi"
+  ],
+  "lat": 23.34316,
+  "lon": 85.3094
+ },
+ {
+  "name": "Jamshedpur",
+  "region": "Jharkhand",
+  "territory": false,
+  "preferred": [
+   "hi"
+  ],
+  "lat": 22.80278,
+  "lon": 86.18545
+ },
+ {
+  "name": "Dhanbad",
+  "region": "Jharkhand",
+  "territory": false,
+  "preferred": [
+   "hi"
+  ],
+  "lat": 23.79759,
+  "lon": 86.42992
+ },
+ {
+  "name": "Bokaro",
+  "region": "Jharkhand",
+  "territory": false,
+  "preferred": [
+   "hi"
+  ],
+  "lat": 23.66934,
+  "lon": 86.15161
+ },
+ {
+  "name": "Raipur",
+  "region": "Chhattisgarh",
+  "territory": false,
+  "preferred": [
+   "hi"
+  ],
+  "lat": 21.23333,
+  "lon": 81.63333
+ },
+ {
+  "name": "Bilaspur",
+  "region": "Chhattisgarh",
+  "territory": false,
+  "preferred": [
+   "hi"
+  ],
+  "lat": 22.08005,
+  "lon": 82.15543
+ },
+ {
+  "name": "Bhilai",
+  "region": "Chhattisgarh",
+  "territory": false,
+  "preferred": [
+   "hi"
+  ],
+  "lat": 21.20919,
+  "lon": 81.4285
+ },
+ {
+  "name": "Durg",
+  "region": "Chhattisgarh",
+  "territory": false,
+  "preferred": [
+   "hi"
+  ],
+  "lat": 21.19147,
+  "lon": 81.27619
+ },
+ {
+  "name": "Guwahati",
+  "region": "Assam",
+  "territory": false,
+  "preferred": [
+   "as"
+  ],
+  "lat": 26.1844,
+  "lon": 91.7458
+ },
+ {
+  "name": "Dibrugarh",
+  "region": "Assam",
+  "territory": false,
+  "preferred": [
+   "as"
+  ],
+  "lat": 27.47989,
+  "lon": 94.90837
+ },
+ {
+  "name": "Silchar",
+  "region": "Assam",
+  "territory": false,
+  "preferred": [
+   "as"
+  ],
+  "lat": 24.82733,
+  "lon": 92.79787
+ },
+ {
+  "name": "Jorhat",
+  "region": "Assam",
+  "territory": false,
+  "preferred": [
+   "as"
+  ],
+  "lat": 26.75751,
+  "lon": 94.20306
+ },
+ {
+  "name": "Tezpur",
+  "region": "Assam",
+  "territory": false,
+  "preferred": [
+   "as"
+  ],
+  "lat": 26.63333,
+  "lon": 92.8
+ },
+ {
+  "name": "Panaji",
+  "region": "Goa",
+  "territory": false,
+  "preferred": [
+   "hi"
+  ],
+  "lat": 15.49574,
+  "lon": 73.82624
+ },
+ {
+  "name": "Margao",
+  "region": "Goa",
+  "territory": false,
+  "preferred": [
+   "hi"
+  ],
+  "lat": 15.27501,
+  "lon": 73.95786
+ },
+ {
+  "name": "Mapusa",
+  "region": "Goa",
+  "territory": false,
+  "preferred": [
+   "hi"
+  ],
+  "lat": 15.59154,
+  "lon": 73.80898
+ },
+ {
+  "name": "Vasco da Gama",
+  "region": "Goa",
+  "territory": false,
+  "preferred": [
+   "hi"
+  ],
+  "lat": 15.39585,
+  "lon": 73.81568
+ },
+ {
+  "name": "Dehradun",
+  "region": "Uttarakhand",
+  "territory": false,
+  "preferred": [
+   "hi"
+  ],
+  "lat": 30.32443,
+  "lon": 78.03392
+ },
+ {
+  "name": "Haridwar",
+  "region": "Uttarakhand",
+  "territory": false,
+  "preferred": [
+   "hi"
+  ],
+  "lat": 29.94791,
+  "lon": 78.16025
+ },
+ {
+  "name": "Haldwani",
+  "region": "Uttarakhand",
+  "territory": false,
+  "preferred": [
+   "hi"
+  ],
+  "lat": 29.22254,
+  "lon": 79.5286
+ },
+ {
+  "name": "Roorkee",
+  "region": "Uttarakhand",
+  "territory": false,
+  "preferred": [
+   "hi"
+  ],
+  "lat": 29.86632,
+  "lon": 77.89118
+ },
+ {
+  "name": "Shimla",
+  "region": "Himachal Pradesh",
+  "territory": false,
+  "preferred": [
+   "hi"
+  ],
+  "lat": 31.10442,
+  "lon": 77.16662
+ },
+ {
+  "name": "Dharamshala",
+  "region": "Himachal Pradesh",
+  "territory": false,
+  "preferred": [
+   "hi"
+  ],
+  "lat": null,
+  "lon": null
+ },
+ {
+  "name": "Solan",
+  "region": "Himachal Pradesh",
+  "territory": false,
+  "preferred": [
+   "hi"
+  ],
+  "lat": 30.90908,
+  "lon": 77.10869
+ },
+ {
+  "name": "Mandi",
+  "region": "Himachal Pradesh",
+  "territory": false,
+  "preferred": [
+   "hi"
+  ],
+  "lat": 31.71194,
+  "lon": 76.93273
+ },
+ {
+  "name": "Jammu",
+  "region": "Jammu and Kashmir",
+  "territory": true,
+  "preferred": [
+   "hi"
+  ],
+  "lat": 32.73528,
+  "lon": 74.86167
+ },
+ {
+  "name": "Srinagar",
+  "region": "Jammu and Kashmir",
+  "territory": true,
+  "preferred": [
+   "hi"
+  ],
+  "lat": 34.08565,
+  "lon": 74.80555
+ },
+ {
+  "name": "Delhi",
+  "region": "Delhi",
+  "territory": true,
+  "preferred": [
+   "hi"
+  ],
+  "lat": 28.65195,
+  "lon": 77.23149
+ },
+ {
+  "name": "New Delhi",
+  "region": "Delhi",
+  "territory": true,
+  "preferred": [
+   "hi"
+  ],
+  "lat": 28.62137,
+  "lon": 77.2148
+ },
+ {
+  "name": "Port Blair",
+  "region": "Andaman and Nicobar Islands",
+  "territory": true,
+  "preferred": [
+   "hi"
+  ],
+  "lat": 11.66613,
+  "lon": 92.74635
+ },
+ {
+  "name": "Chandigarh",
+  "region": "Chandigarh",
+  "territory": true,
+  "preferred": [
+   "hi"
+  ],
+  "lat": 30.73629,
+  "lon": 76.7884
+ },
+ {
+  "name": "Silvassa",
+  "region": "Dadra and Nagar Haveli and Daman and Diu",
+  "territory": true,
+  "preferred": [
+   "hi"
+  ],
+  "lat": 20.27386,
+  "lon": 72.99673
+ },
+ {
+  "name": "Daman",
+  "region": "Dadra and Nagar Haveli and Daman and Diu",
+  "territory": true,
+  "preferred": [
+   "hi"
+  ],
+  "lat": 20.41431,
+  "lon": 72.83236
+ },
+ {
+  "name": "Diu",
+  "region": "Dadra and Nagar Haveli and Daman and Diu",
+  "territory": true,
+  "preferred": [
+   "hi"
+  ],
+  "lat": 20.71405,
+  "lon": 70.98224
+ },
+ {
+  "name": "Kavaratti",
+  "region": "Lakshadweep",
+  "territory": true,
+  "preferred": [
+   "hi"
+  ],
+  "lat": 10.56688,
+  "lon": 72.64203
+ },
+ {
+  "name": "Leh",
+  "region": "Ladakh",
+  "territory": true,
+  "preferred": [
+   "hi"
+  ],
+  "lat": 34.16504,
+  "lon": 77.58402
+ },
+ {
+  "name": "Kargil",
+  "region": "Ladakh",
+  "territory": true,
+  "preferred": [
+   "hi"
+  ],
+  "lat": 34.55765,
+  "lon": 76.12622
+ },
+ {
+  "name": "Puducherry",
+  "region": "Puducherry",
+  "territory": true,
+  "preferred": [
+   "ta"
+  ],
+  "lat": 11.93381,
+  "lon": 79.82979
+ },
+ {
+  "name": "Karaikal",
+  "region": "Puducherry",
+  "territory": true,
+  "preferred": [
+   "ta"
+  ],
+  "lat": 10.91667,
+  "lon": 79.83333
+ },
+ {
+  "name": "Mahe",
+  "region": "Puducherry",
+  "territory": true,
+  "preferred": [
+   "ta"
+  ],
+  "lat": 11.70172,
+  "lon": 75.53474
+ },
+ {
+  "name": "Yanam",
+  "region": "Puducherry",
+  "territory": true,
+  "preferred": [
+   "ta"
+  ],
+  "lat": 16.73308,
+  "lon": 82.21364
+ },
+ {
+  "name": "Gangtok",
+  "region": "Sikkim",
+  "territory": false,
+  "preferred": [
+   "hi"
+  ],
+  "lat": 27.32574,
+  "lon": 88.61216
+ },
+ {
+  "name": "Namchi",
+  "region": "Sikkim",
+  "territory": false,
+  "preferred": [
+   "hi"
+  ],
+  "lat": 27.16494,
+  "lon": 88.3638
+ },
+ {
+  "name": "Imphal",
+  "region": "Manipur",
+  "territory": false,
+  "preferred": [
+   "hi"
+  ],
+  "lat": 24.80805,
+  "lon": 93.9442
+ },
+ {
+  "name": "Thoubal",
+  "region": "Manipur",
+  "territory": false,
+  "preferred": [
+   "hi"
+  ],
+  "lat": 24.63881,
+  "lon": 93.99639
+ },
+ {
+  "name": "Itanagar",
+  "region": "Arunachal Pradesh",
+  "territory": false,
+  "preferred": [
+   "hi"
+  ],
+  "lat": 27.08694,
+  "lon": 93.60987
+ },
+ {
+  "name": "Naharlagun",
+  "region": "Arunachal Pradesh",
+  "territory": false,
+  "preferred": [
+   "hi"
+  ],
+  "lat": 27.10467,
+  "lon": 93.69518
+ },
+ {
+  "name": "Pasighat",
+  "region": "Arunachal Pradesh",
+  "territory": false,
+  "preferred": [
+   "hi"
+  ],
+  "lat": 28.06631,
+  "lon": 95.32678
+ },
+ {
+  "name": "Agartala",
+  "region": "Tripura",
+  "territory": false,
+  "preferred": [
+   "hi"
+  ],
+  "lat": 23.83605,
+  "lon": 91.27939
+ },
+ {
+  "name": "Udaipur (Tripura)",
+  "region": "Tripura",
+  "territory": false,
+  "preferred": [
+   "hi"
+  ],
+  "lat": 23.53333,
+  "lon": 91.48333
+ },
+ {
+  "name": "Aizawl",
+  "region": "Mizoram",
+  "territory": false,
+  "preferred": [
+   "hi"
+  ],
+  "lat": 23.72894,
+  "lon": 92.71791
+ },
+ {
+  "name": "Lunglei",
+  "region": "Mizoram",
+  "territory": false,
+  "preferred": [
+   "hi"
+  ],
+  "lat": 22.89247,
+  "lon": 92.74218
+ },
+ {
+  "name": "Dimapur",
+  "region": "Nagaland",
+  "territory": false,
+  "preferred": [
+   "hi"
+  ],
+  "lat": 25.91174,
+  "lon": 93.7217
+ },
+ {
+  "name": "Kohima",
+  "region": "Nagaland",
+  "territory": false,
+  "preferred": [
+   "hi"
+  ],
+  "lat": 25.67467,
+  "lon": 94.11099
+ },
+ {
+  "name": "Shillong",
+  "region": "Meghalaya",
+  "territory": false,
+  "preferred": [
+   "hi"
+  ],
+  "lat": 25.56892,
+  "lon": 91.88313
+ },
+ {
+  "name": "Tura",
+  "region": "Meghalaya",
+  "territory": false,
+  "preferred": [
+   "hi"
+  ],
+  "lat": 25.51421,
+  "lon": 90.20239
+ }
+]

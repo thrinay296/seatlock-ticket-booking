@@ -25,6 +25,16 @@ public class Checkout {
 
   @Transactional
   public Receipt settle(long user, UUID id, UUID key, Outcome result) {
+    return settle(user, id, key, result, Method.UPI);
+  }
+
+  public enum Method {
+    UPI,
+    CARD
+  }
+
+  @Transactional
+  public Receipt settle(long user, UUID id, UUID key, Outcome result, Method method) {
     String status = reservations.lock(id, user, false);
     var previous =
         db.queryForList(
@@ -48,8 +58,8 @@ public class Checkout {
       db.update(
           """
 insert into bookings(id,total)
-select i.reservation_id,count(*)*s.price from inventory i join shows s on s.id=i.show_id
-where i.reservation_id=? group by i.reservation_id,s.price
+select i.reservation_id,sum(s.price+k.extra) from inventory i join shows s on s.id=i.show_id
+join seats a on a.id=i.seat_id join seat_categories k on k.name=a.category where i.reservation_id=? group by i.reservation_id,s.price
 """,
           id);
       db.update(
@@ -58,10 +68,11 @@ where i.reservation_id=? group by i.reservation_id,s.price
           id);
     }
     db.update(
-        "insert into payments(reservation_id,request_key,outcome) values(?,?,?)",
+        "insert into payments(reservation_id,request_key,outcome,method) values(?,?,?,?)",
         id,
         key,
-        result.name());
+        result.name(),
+        method.name());
     return new Receipt(id, result);
   }
 }
