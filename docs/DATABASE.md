@@ -1,3 +1,5 @@
+> Original release notes. See [the India upgrade](INDIA.md) for current inventory, live updates, data and verification.
+
 # PostgreSQL model
 
 ```mermaid

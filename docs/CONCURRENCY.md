@@ -1,3 +1,5 @@
+> Original release notes. See [the India upgrade](INDIA.md) for current inventory, live updates, data and verification.
+
 # Who wins the last seat?
 
 At PostgreSQL READ COMMITTED the claim is a conditional UPDATE. A competing writer waits for the row and rechecks its predicate on the committed version. Zero changed rows means the request loses. The conflict exception rolls back the inserted reservation and any earlier seat writes. Requests sort distinct seat IDs before taking locks. No read from the seat map authorizes a write.

@@ -1,3 +1,5 @@
+> Original release notes. See [the India upgrade](INDIA.md) for current inventory, live updates, data and verification.
+
 # Request path
 
 The browser loads static HTML, JS and CSS from the same Spring Boot JAR as the API. A bearer filter authenticates before MVC binds and validates records. Controllers translate HTTP. Services own policy and transaction boundaries. PostgreSQL is shared across processes.

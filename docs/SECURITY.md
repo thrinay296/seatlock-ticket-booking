@@ -1,3 +1,5 @@
+> Original release notes. See [the India upgrade](INDIA.md) for current inventory, live updates, data and verification.
+
 # Trust boundaries
 
 The browser holds a 30-minute HS256 JWT in memory. Refresh clears it. The API uses explicit Authorization headers and no session cookies, so CSRF is disabled. There is no cross-origin allowlist. Reassess both choices if cookie login is introduced. Use TLS and generate a unique high-entropy signing secret. Rotate to invalidate all outstanding tokens.
