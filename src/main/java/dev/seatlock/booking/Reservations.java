@@ -53,8 +53,10 @@ from shows where id=? and starts>clock_timestamp() returning expires
       int changed =
           db.update(
               """
-update inventory set reservation_id=?
-where show_id=? and seat_id=? and reservation_id is null
+insert into inventory(show_id,seat_id,screen_id,reservation_id)
+select sh.id,a.id,a.screen_id,? from shows sh join seats a on a.screen_id=sh.screen_id
+where sh.id=? and a.id=? and not a.blocked and coalesce(a.ordinal,100)>sh.demo_blocks
+on conflict(show_id,seat_id) do update set reservation_id=excluded.reservation_id where inventory.reservation_id is null
 """,
               id,
               request.show,
@@ -121,7 +123,8 @@ where b.id=r.id and b.id=? and s.starts>clock_timestamp()+interval '1 hour'
   List<Map<String, Object>> history(long user, boolean admin) {
     return db.queryForList(
         """
-select r.id,r.status,r.expires,s.starts,s.price,e.name,t.name as theatre,c.name as screen,b.total,b.cancelled,
+select r.id,r.status,r.expires,s.starts,s.price,e.name,t.name as theatre,c.name as screen,(select name from cities where id=t.city_id) city,
+coalesce(b.total,(select sum(s.price+k.extra) from inventory i join seats a on a.id=i.seat_id join seat_categories k on k.name=a.category where i.reservation_id=r.id)) total,b.cancelled,
 coalesce((select string_agg(a.label,', ' order by a.label) from booking_items x join seats a on a.id=x.seat_id where x.booking_id=r.id),
 (select string_agg(a.label,', ' order by a.label) from inventory i join seats a on a.id=i.seat_id where i.reservation_id=r.id)) as labels
 from reservations r join shows s on r.show_id=s.id join events e on e.id=s.event_id

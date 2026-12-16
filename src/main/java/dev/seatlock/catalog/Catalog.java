@@ -42,16 +42,18 @@ public class Catalog {
         """
 select s.id,e.id as event,e.name,e.kind,e.description,t.name as theatre,c.name as screen,s.starts,s.price
 from shows s join events e on e.id=s.event_id join screens c on c.id=s.screen_id
-join theatres t on t.id=c.theatre_id where starts>clock_timestamp() order by starts
+join theatres t on t.id=c.theatre_id where not c.generated and starts>clock_timestamp() order by starts limit 300
 """);
   }
 
   List<Map<String, Object>> seats(long id) {
     return db.queryForList(
         """
-select i.seat_id as id,s.label,coalesce(r.status,'AVAILABLE') as status
-from inventory i join seats s on i.seat_id=s.id left join reservations r on r.id=i.reservation_id
-where i.show_id=? order by s.label
+select s.id,s.label,s.category,h.price+k.extra price,
+case when s.blocked or coalesce(s.ordinal,100)<=h.demo_blocks then 'BLOCKED' else coalesce(r.status,'AVAILABLE') end status
+from shows h join seats s on h.screen_id=s.screen_id join seat_categories k on k.name=s.category
+left join inventory i on i.show_id=h.id and i.seat_id=s.id left join reservations r on r.id=i.reservation_id
+where h.id=? order by s.label
 """,
         id);
   }

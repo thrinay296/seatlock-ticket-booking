@@ -20,7 +20,12 @@ import org.springframework.web.server.ResponseStatusException;
 import org.testcontainers.containers.PostgreSQLContainer;
 
 @SpringBootTest(
-    properties = {"spring.flyway.placeholders.demo=true", "ADMIN_EMAIL=", "HOLD_SECONDS=300"})
+    properties = {
+      "DEMO=true",
+      "spring.flyway.placeholders.demo=true",
+      "ADMIN_EMAIL=",
+      "HOLD_SECONDS=300"
+    })
 @AutoConfigureMockMvc
 class BookingTest {
   @DynamicPropertySource
@@ -47,12 +52,27 @@ class BookingTest {
   @Autowired ObjectMapper mapper;
   long user;
 
+  @Test
+  void cinemaQueries() throws Exception {
+    dev.seatlock.catalog.StatisticsTest.verify(db);
+    int city = db.queryForObject("select id from cities where name='Hyderabad'", Integer.class);
+    mvc.perform(get("/api/catalog/movies").param("city", "" + city).param("language", "Telugu"))
+        .andExpect(status().isOk())
+        .andExpect(jsonPath("$[0].languages").value("Telugu"));
+    mvc.perform(get("/api/catalog/venues").param("city", "" + city))
+        .andExpect(status().isOk())
+        .andExpect(jsonPath("$[0].source").exists());
+    mvc.perform(get("/api/catalog/movies").param("city", "-1")).andExpect(jsonPath("$").isEmpty());
+  }
+
   @BeforeEach
   void prepare() {
+    db.update(
+        "update shows set starts=now()+interval '100 days'+id*interval '1 day' where id in (1,2)");
     db.execute("truncate payments,booking_items,bookings,inventory,reservations");
     db.update(
         "insert into inventory(show_id,seat_id,screen_id) select s.id,t.id,s.screen_id from shows s"
-            + " join seats t using(screen_id)");
+            + " join seats t using(screen_id) where s.screen_id=1");
     user =
         db.queryForObject(
             "insert into accounts(email,hash,role) values(?,'unused','CUSTOMER') returning id",
@@ -91,18 +111,33 @@ class BookingTest {
     }
   }
 
+  @Test
+  void tenBuyersSparse() throws Exception {
+    db.update("delete from inventory where show_id=1");
+    assertEquals(1, contend(true, 10));
+  }
+
   int contend(boolean same) throws Exception {
+    return contend(same, 12);
+  }
+
+  int contend(boolean same, int buyers) throws Exception {
     try (var pool = Executors.newVirtualThreadPerTaskExecutor()) {
-      var gate = new CyclicBarrier(12);
+      var gate = new CyclicBarrier(buyers);
       var tasks = new ArrayList<Future<Integer>>();
-      for (long i = 1; i <= 12; i++) {
+      for (long i = 1; i <= buyers; i++) {
+        long buyer =
+            db.queryForObject(
+                "insert into accounts(email,hash,role) values(?,'unused','CUSTOMER') returning id",
+                Long.class,
+                UUID.randomUUID().toString());
         long seat = same ? 1 : i;
         tasks.add(
             pool.submit(
                 () -> {
                   gate.await(10, TimeUnit.SECONDS);
                   try {
-                    hold(seat);
+                    reservations.reserve(buyer, new Reservations.Request(1, List.of(seat)));
                     return 1;
                   } catch (ResponseStatusException e) {
                     assertEquals(409, e.getStatusCode().value());

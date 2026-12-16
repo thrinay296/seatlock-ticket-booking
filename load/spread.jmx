@@ -9,6 +9,7 @@
 <stringProp name="ThreadGroup.num_threads">${__P(users,10)}</stringProp>
 <stringProp name="ThreadGroup.ramp_time">${__P(ramp,1)}</stringProp>
 </ThreadGroup><hashTree>
+<SyncTimer guiclass="TestBeanGUI" testclass="SyncTimer" testname="Release together"><intProp name="groupSize">0</intProp><longProp name="timeoutInMs">15000</longProp></SyncTimer><hashTree/>
 <HeaderManager guiclass="HeaderPanel" testclass="HeaderManager" testname="Bearer and JSON"><collectionProp name="HeaderManager.headers">
 <elementProp name="" elementType="Header"><stringProp name="Header.name">Authorization</stringProp><stringProp name="Header.value">Bearer ${__groovy(System.getenv('SEAT_TOKEN'))}</stringProp></elementProp>
 <elementProp name="" elementType="Header"><stringProp name="Header.name">Content-Type</stringProp><stringProp name="Header.value">application/json</stringProp></elementProp>

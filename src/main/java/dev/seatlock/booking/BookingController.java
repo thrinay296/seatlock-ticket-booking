@@ -28,7 +28,7 @@ class BookingController {
     return reservations.reserve(user(p), request);
   }
 
-  record Payment(@NotNull Checkout.Outcome scenario) {}
+  record Payment(@NotNull Checkout.Outcome scenario, Checkout.Method method) {}
 
   @PostMapping("/reservations/{id}/confirm")
   Checkout.Receipt confirm(
@@ -37,7 +37,8 @@ class BookingController {
       @RequestHeader("Idempotency-Key") UUID key,
       @Valid @RequestBody Payment payment) {
     var result = simulator.charge(payment.scenario);
-    return checkout.settle(user(p), id, key, result);
+    return checkout.settle(
+        user(p), id, key, result, payment.method == null ? Checkout.Method.UPI : payment.method);
   }
 
   @GetMapping("/history")
