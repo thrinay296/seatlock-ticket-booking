@@ -1,3 +1,5 @@
+> Original release notes. See [the India upgrade](INDIA.md) for current inventory, live updates, data and verification.
+
 # Reservation and payment
 
 1. Select 1–10 distinct seats for a future show. The hold ends after HOLD_SECONDS (300 by default) or at showtime, whichever comes first.

@@ -1,3 +1,5 @@
+> Original release notes. See [the India upgrade](INDIA.md) for current inventory, live updates, data and verification.
+
 # Local verification • 15 December 2026
 
 Windows, AMD Ryzen 7 7730U, 16 logical processors, Corretto 21.0.13, Maven 3.9.11, Spring Boot 3.5.14, PostgreSQL 18.4 on loopback. Flyway reported that its tested range ended at 17. Docker was unavailable locally. Compose and Testcontainers use 17. No paid or public load tests.

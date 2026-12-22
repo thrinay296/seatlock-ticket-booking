@@ -1,3 +1,5 @@
+> Original release notes. See [the India upgrade](INDIA.md) for current inventory, live updates, data and verification.
+
 # Design decisions
 
 - One deployable JAR keeps browser and API same-origin and allows one database transaction to cover inventory, booking and payment records. Split services only for independent ownership or measured scaling needs.

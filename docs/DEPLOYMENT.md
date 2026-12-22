@@ -1,3 +1,5 @@
+> Original release notes. See [the India upgrade](INDIA.md) for current inventory, live updates, data and verification.
+
 # Deployment checklist
 
 [SeatLock on Render](https://seatlock-ticket-booking.onrender.com) was verified on 15 December 2026 using Render Free and Neon Free in Ohio. The service used the public Git repository form, Docker and main. For direct TLS the JDBC URL included sslmode=verify-full&sslfactory=org.postgresql.ssl.DefaultJavaSSLFactory. The pool was limited to four connections. Check the deployed commit after changes as public Git URLs may need manual deployment. The Blueprint below is an alternative for a new deployment.

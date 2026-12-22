@@ -12,7 +12,9 @@ class Throttle extends OncePerRequestFilter {
   private final HashMap<String, Integer> counts = new HashMap<>();
   private long window;
   private final int writeLimit;
-  Throttle(@org.springframework.beans.factory.annotation.Value("${WRITE_LIMIT:120}") int writeLimit) {
+
+  Throttle(
+      @org.springframework.beans.factory.annotation.Value("${WRITE_LIMIT:120}") int writeLimit) {
     this.writeLimit = writeLimit;
   }
 

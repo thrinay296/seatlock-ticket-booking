@@ -1,3 +1,5 @@
+> Original release notes. See [the India upgrade](INDIA.md) for current inventory, live updates, data and verification.
+
 # HTTP reference
 
 Open /swagger-ui/index.html or /v3/api-docs. Send JSON and an Authorization header with Bearer followed by the login token. UUIDs identify holds and bookings. Numeric IDs identify catalog records. Prices are INR.
